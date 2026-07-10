@@ -12,7 +12,7 @@ function Header() {
   return (
     <nav
       style={{
-        background: "#050505",
+        background: "#3b0c0c",
         padding: "25px 40px",
         borderBottom: "1px solid #111",
       }}
