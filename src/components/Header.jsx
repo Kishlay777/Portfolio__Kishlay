@@ -1,4 +1,4 @@
-import { NavLink } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import robot from "../assets/robot.png";
 
 function Header() {
@@ -22,9 +22,10 @@ function Header() {
           maxWidth: "1200px",
           margin: "0 auto",
           display: "flex",
-          justifyContent: "space-between",
+          // justifyContent: "center",
           alignItems: "center",
           flexWrap: "wrap",
+          gap : "2px",
         }}
       >
         {/* Robot Logo */}
@@ -38,6 +39,15 @@ function Header() {
             cursor: "pointer",
           }}
         />
+        <Link to="/"
+        style={{
+          marginRight: "auto",
+          color: "white",
+          fontSize: "24px",
+          fontWeight: "bold",
+        }}>
+          Portfolio
+        </Link>
 
         {/* Navigation Links */}
         <div
